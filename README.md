@@ -72,4 +72,4 @@ Load Characteristics:
 
 Result:
 
-The load test on separately excited generators and to obtain the characteristics was verified. D.C. shunt generator, and its open circuit and load characteristics were obtained.
+The load test on separately excited generators and to obtain the characteristics was verified.
